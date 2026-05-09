@@ -23,8 +23,8 @@ public class Main {
             Consumer consumer = new MyConsumer(channel);
             channel.basicConsume(queueName, true, consumer);
 
-            // channel.close();
-            // connection.close();
+            //channel.close();
+            //connection.close();
         } catch (Exception e) {
             throw new RuntimeException(e);
         }

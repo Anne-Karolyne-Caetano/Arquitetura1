@@ -1,8 +1,9 @@
 plugins {
     id 'java'
+    id 'application'
 }
 
-group = 'br.edu.ifal'
+group = 'br.edu.ifal.Main'
 version = '1.0-SNAPSHOT'
 
 repositories {
@@ -22,4 +23,8 @@ dependencies {
 
 test {
     useJUnitPlatform()
+}
+
+application {
+    mainClass = 'br.edu.ifal.Main' // Isso diz ao Gradle onde o programa começa
 }
